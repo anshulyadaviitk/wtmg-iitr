@@ -112,12 +112,12 @@ export function InvitedTalksSection() {
               </h2>
 
               <div className="flex flex-wrap gap-3">
-                {talk.speaker && (
-                  <div className="flex items-center bg-blue-50 text-blue-700 px-4 py-2 rounded-full">
-                    <UserIcon className="h-5 w-5 mr-2" />
-                    <span className="font-medium">{talk.speaker}</span>
-                  </div>
-                )}
+                {talk.id && (
+  <div className="flex items-center bg-blue-50 text-blue-700 px-4 py-2 rounded-full">
+    <MicrophoneIcon className="h-5 w-5 mr-2" />
+    <span className="font-medium">{talk.id}</span>
+  </div>
+)}
 
                 {talk.date && (
                   <div className="flex items-center bg-green-50 text-green-700 px-4 py-2 rounded-full">
